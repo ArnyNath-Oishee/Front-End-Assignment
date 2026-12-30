@@ -232,3 +232,32 @@ p { font-size: 16px; line-height: 1.75; color: var(--muted); }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; }
 }
+.primary-button:hover {
+    transform: translateY(-2px);
+}
+/* Category hover effect */
+.category-card {
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Recipe image hover effect */
+.recipe-image {
+    transition: transform 0.3s ease;
+}
+
+.recipe-card:hover .recipe-image {
+    transform: scale(1.05);
+}
+
+/* Category button hover effect */
+.category-all {
+    transition: background-color 0.3s ease;
+}
+
+.category-all:hover {
+    background-color: #bde8f2;
+}
